@@ -1,0 +1,154 @@
+[
+  {
+    "label": "Try now",
+    "href": "https://business.gemini.google/?utm_source=cloud.google.com/blog&utm_medium=et&utm_campaign=FY26-Q2-GLOBAL-GLO27877-physicalevent-er-next26-mc-105752"
+  },
+  {
+    "label": "영문",
+    "href": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform?e=48754805"
+  },
+  {
+    "label": "Gemini Enterprise Agent Platform",
+    "href": "https://console.cloud.google.com/agent-platform/overview"
+  },
+  {
+    "label": "Gemini Enterprise app",
+    "href": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise"
+  },
+  {
+    "label": "Gemini 3.1 Pro",
+    "href": "https://deepmind.google/models/gemini/pro/"
+  },
+  {
+    "label": "Gemini 3.1 Flash Image",
+    "href": "https://deepmind.google/models/gemini-image/flash/"
+  },
+  {
+    "label": "Lyria 3",
+    "href": "https://deepmind.google/models/lyria/"
+  },
+  {
+    "label": "Gemma 4",
+    "href": "https://deepmind.google/models/gemma/gemma-4/"
+  },
+  {
+    "label": "gent Platform",
+    "href": "https://console.cloud.google.com/agent-platform/overview"
+  },
+  {
+    "label": "ADK",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/adk"
+  },
+  {
+    "label": "Agent Studio",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agent-studio/overview"
+  },
+  {
+    "label": "Agent Garden",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/agent-garden"
+  },
+  {
+    "label": "Agent Runtime",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime"
+  },
+  {
+    "label": "Agent Sandbox",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox/code-execution-overview"
+  },
+  {
+    "label": "Agent Memory Bank",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank"
+  },
+  {
+    "label": "Agent Session",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sessions"
+  },
+  {
+    "label": "Agent Identity",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/agent-identity"
+  },
+  {
+    "label": "권한 정책",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/runtime/agent-identity"
+  },
+  {
+    "label": "Agent Registry",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/agent-registry"
+  },
+  {
+    "label": "Agent Gateway",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/gateways/agent-gateway-overview"
+  },
+  {
+    "label": "Model Armor",
+    "href": "https://cloud.google.com/security/products/model-armor?e=48754805&hl=en"
+  },
+  {
+    "label": "Agent Threat Detection",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/view-security-findings"
+  },
+  {
+    "label": "Security Command Center",
+    "href": "https://cloud.google.com/security/products/security-command-center"
+  },
+  {
+    "label": "Agent Security",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/view-security-findings"
+  },
+  {
+    "label": "Agent Simulation",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize/evaluation/evaluate-simulated"
+  },
+  {
+    "label": "Agent Evaluation",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize/evaluation/agent-evaluation"
+  },
+  {
+    "label": "Agent Observability",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize/observability/overview"
+  },
+  {
+    "label": "Agent Optimizer",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize/evaluation/optimize-agent"
+  },
+  {
+    "label": "문서",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform"
+  },
+  {
+    "label": "릴리스 노트",
+    "href": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+  },
+  {
+    "label": "Agent Platform",
+    "href": "http://cloud.google.com/products/gemini-enterprise-agent-platform"
+  },
+  {
+    "label": "AI 및 머신러닝",
+    "href": "https://cloud.google.com/blog/ko/products/ai-machine-learning"
+  },
+  {
+    "label": "개발 및 IT운영",
+    "href": "https://cloud.google.com/blog/ko/topics/developers"
+  },
+  {
+    "label": "Next",
+    "href": "https://cloud.google.com/blog/ko/topics/next"
+  },
+  {
+    "label": "AI & Machine Learning 에이전틱 태스크포스를 위한 Gemini Enterprise: 장기 실행 에이전트, 에이전틱 협업 공간, 고급 거버넌스 등 발표 작성자: Maryam Gholami • 전문 길이: 5분",
+    "href": "https://cloud.google.com/blog/ko/products/ai-machine-learning/whats-new-in-gemini-enterprise"
+  },
+  {
+    "label": "AI & Machine Learning 새로운 Gemini Enterprise: 에이전트 개발, 오케스트레이션 및 거버넌스를 위한 단일 플랫폼 작성자: Brian Delahunty • 전문 길이: 4분",
+    "href": "https://cloud.google.com/blog/ko/products/ai-machine-learning/the-new-gemini-enterprise-one-platform-for-agent-development"
+  },
+  {
+    "label": "Compute Google AI 인프라의 미래: 에이전틱 시대를 위한 확장 작성자: Amin Vahdat • 전문 길이: 6분",
+    "href": "https://cloud.google.com/blog/ko/products/compute/ai-infrastructure-at-next26"
+  },
+  {
+    "label": "Security & Identity Next ‘26: AI 시대 보안의 재정의, 구글 클라우드와 Wiz가 함께 그리는 미래 작성자: Francis deSouza • 전문 길이: 13분",
+    "href": "https://cloud.google.com/blog/ko/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz"
+  }
+]
